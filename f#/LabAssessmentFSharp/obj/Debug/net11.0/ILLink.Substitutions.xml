@@ -1,0 +1,14 @@
+<linker>
+  <assembly fullname="LabAssessmentFSharp">
+    <resource name="FSharpSignatureData.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationData.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.LabAssessmentFSharp" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.LabAssessmentFSharp" action="remove"></resource>
+  </assembly>
+</linker>

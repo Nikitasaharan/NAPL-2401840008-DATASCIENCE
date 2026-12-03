@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "otd/ebdo4ns=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Nikita\\Downloads\\f#\\LabAssessmentFSharp\\LabAssessmentFSharp.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Nikita\\.nuget\\packages\\fsharp.core\\11.0.101\\fsharp.core.11.0.101.nupkg.sha512"
+  ],
+  "logs": []
+}
